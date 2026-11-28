@@ -23,7 +23,7 @@
   
 ## 🛠️ About Me 💻
 
-- 👩‍💻 Hi! I am **Priyanka Kumari**.
+- 👩‍💻 Hi! I am **Priyanka Kumari Mahato**.
 - 🌱 I am passionate about programming and technology.
 - 💻 Interested in Web Development and Software Development.
 - 🚀 Always learning new skills and building creative projects.
