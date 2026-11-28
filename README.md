@@ -35,6 +35,7 @@ I'm a **BCA student and frontend developer from Birgunj, Nepal** who loves turni
 Outside coursework I build side projects, practice UI design in Figma, and I'm looking for an internship where I can learn from a real engineering team and ship things that matter.
 
 - 🎓 Pursuing **Bachelor of Computer Applications (BCA)**, graduating 2030
+- Looking for Paid **Internship**
 - 🔭 Building responsive, fast and clean web applications
 - 🌱 Learning Java, C and prompt engineering through certifications
 - 🗣️ Languages: **Nepali, Bhojpuri** (native) · **Hindi** (fluent) · **English** (professional)
